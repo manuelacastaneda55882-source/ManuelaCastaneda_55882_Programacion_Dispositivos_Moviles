@@ -1,0 +1,14 @@
+build/
+.gradle/
+.kotlin/
+.idea/
+*.iml
+!FundamentosKotlin_ManuelaCastaneda.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+out/
+*.apk
+*.aab
+.DS_Store
