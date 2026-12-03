@@ -71,6 +71,13 @@ fun HomeScreen(
             BotonInicio("Películas", Icons.Filled.PlayArrow, onPeliculas, principal = true)
             Spacer(Modifier.height(12.dp))
             BotonInicio("Planetas", Icons.Filled.Place, onPlanetas, principal = false)
+            Spacer(Modifier.height(40.dp))
+            Text(
+                text = "Manuela Castañeda",
+                style = MaterialTheme.typography.titleSmall,
+                color = MaterialTheme.colorScheme.secondary,
+                textAlign = TextAlign.Center
+            )
         }
     }
 }

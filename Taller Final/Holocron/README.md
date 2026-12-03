@@ -22,7 +22,7 @@ App Android hecha en **Kotlin + Jetpack Compose + MVVM** que consulta la API pú
 
 ## Tecnologías
 
-- Kotlin, Jetpack Compose, Material 3 (tema oscuro con acentos amarillos)
+- Kotlin, Jetpack Compose, Material 3 (tema claro color coral suave)
 - ViewModel + `StateFlow` + `sealed interface` para los estados
 - Retrofit 2.11.0 + Gson
 - Coroutines (`viewModelScope`, `async`, `awaitAll`, `coroutineScope`)
